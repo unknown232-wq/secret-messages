@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confession</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fce4ec;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+        h1 { color: #d81b60; margin-bottom: 10px; }
+        p { color: #555; margin-bottom: 20px; }
+        textarea {
+            width: 100%;
+            height: 150px;
+            padding: 12px;
+            border: 2px solid #f8bbd0;
+            border-radius: 10px;
+            resize: none;
+            box-sizing: border-box;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        textarea:focus {
+            outline: none;
+            border-color: #d81b60;
+        }
+        button {
+            background-color: #d81b60;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #ad1457;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Confession</h1>
+    <p>Send your message anonymously</p>
+
+    
+    <form action="https://formsubmit.co/siaunknown232@gmail.com" method="POST">
+        <label style="display: block; text-align: left; margin-bottom: 5px; color: #333;">Send your message here:</label>
+        <textarea name="message" placeholder="Confess kana bes...." required></textarea>
+        
+        <button type="Submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
